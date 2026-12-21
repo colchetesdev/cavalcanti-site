@@ -1,0 +1,66 @@
+.perto {
+  background: var(--nevoa);
+}
+.par {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 40px);
+  align-items: start;
+}
+.par figure {
+  margin: 0;
+}
+.par figure + figure {
+  margin-top: clamp(0px, 8vw, 112px);
+}
+.par .q {
+  position: relative;
+  border-radius: var(--r);
+  overflow: hidden;
+}
+.par img {
+  aspect-ratio: 3/4;
+  object-fit: cover;
+}
+.par .q span {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px 7px 10px;
+  border-radius: 99px;
+  background: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.par .q span::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--azul);
+}
+.par figcaption {
+  padding-top: 18px;
+}
+.par figcaption p {
+  margin-top: 8px;
+  color: var(--texto);
+}
+@media (max-width: 700px) {
+  .par {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .par figure + figure {
+    margin-top: 0;
+  }
+  .par .q span {
+    font-size: 14px;
+    padding: 6px 12px 6px 9px;
+  }
+}

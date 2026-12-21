@@ -1,0 +1,56 @@
+#topo {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 9;
+  color: #fff;
+  transition: background 0.25s;
+}
+#topo.fixo {
+  background: var(--noite);
+}
+#topo .w {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  min-height: 84px;
+  transition: min-height 0.25s;
+}
+#topo.fixo .w {
+  min-height: 70px;
+}
+nav {
+  display: flex;
+  gap: 30px;
+}
+nav a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 7px;
+}
+#topo .b {
+  min-height: 46px;
+  padding: 8px 22px;
+  font-size: 16px;
+}
+@media (max-width: 820px) {
+  nav {
+    display: none;
+  }
+  #topo .w {
+    min-height: 72px;
+  }
+  .marca img {
+    width: 46px;
+  }
+}
+@media (max-width: 820px) {
+  #topo .b {
+    padding-inline: 18px;
+  }
+}

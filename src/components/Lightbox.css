@@ -1,0 +1,47 @@
+dialog {
+  position: fixed;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  background: #01132d;
+  color: #fff;
+}
+dialog[open] {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+dialog img {
+  height: 100%;
+  object-fit: contain;
+  padding: 16px;
+}
+.barra {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px clamp(16px, 3vw, 32px) 22px;
+}
+.barra p {
+  flex: 1 1 240px;
+  max-width: none;
+}
+@media (max-width: 600px) {
+  .barra {
+    flex-wrap: wrap;
+  }
+  .barra p {
+    flex-basis: 100%;
+  }
+  #quero {
+    order: 5;
+    flex: 1 1 100%;
+  }
+  #fechar {
+    margin-left: auto;
+  }
+}

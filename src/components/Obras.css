@@ -1,0 +1,82 @@
+.obras {
+  background: var(--noite);
+  color: #fff;
+  overflow: hidden;
+}
+.ctrl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 28px 0 30px;
+}
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.filtros button {
+  min-height: 46px;
+  padding: 8px 20px;
+  border-radius: 99px;
+  border: 1.5px solid #ffffff66;
+  background: none;
+  font-weight: 500;
+}
+.filtros button:hover {
+  border-color: #fff;
+}
+.filtros button[aria-pressed="true"] {
+  background: #fff;
+  border-color: #fff;
+  color: var(--noite);
+}
+.setas {
+  display: flex;
+  gap: 8px;
+}
+#trilho {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  --m: max(clamp(18px, 3.6vw, 48px), calc((100vw - 1320px) / 2 + 48px));
+  padding-inline: var(--m);
+  scroll-padding-inline: var(--m);
+}
+#trilho::-webkit-scrollbar,
+.abas::-webkit-scrollbar {
+  display: none;
+}
+#trilho button {
+  flex: none;
+  scroll-snap-align: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: zoom-in;
+  --h: clamp(300px, 42vw, 540px);
+  width: min(calc(var(--h) * var(--p)), 84vw);
+}
+#trilho img {
+  height: var(--h);
+  object-fit: cover;
+  border-radius: var(--r);
+}
+#trilho button:focus-visible {
+  outline: none;
+}
+#trilho button:focus-visible img {
+  outline: 3px solid #fff;
+  outline-offset: -6px;
+}
+#trilho span {
+  display: block;
+  padding-top: 12px;
+  color: #dcdff0;
+  font-size: 16px;
+  line-height: 1.4;
+}

@@ -1,0 +1,43 @@
+footer {
+  background: var(--noite);
+  color: #fff;
+  padding-block: clamp(48px, 6vw, 80px);
+}
+footer .w {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 72px;
+  align-items: center;
+}
+footer .marca img {
+  width: 96px;
+}
+footer .marca b {
+  font-size: 28px;
+}
+footer .marca span {
+  font-size: 17px;
+}
+footer dl {
+  margin: 0;
+}
+footer dt {
+  color: #c3cbe2;
+  font-size: 15px;
+}
+footer dd {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+footer dd a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-underline-offset: 5px;
+}
+footer dd.x {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
